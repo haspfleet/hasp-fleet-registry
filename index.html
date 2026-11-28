@@ -890,7 +890,7 @@ function renderVehicle(v) {
     printWindow.print();
   });
 
-  label.append(header, qr, details);
+  label.append(qr, details);
   container.append(label, printButton);
   $("vehicleDetails").replaceChildren(container);
 }
