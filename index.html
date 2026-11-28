@@ -1169,17 +1169,16 @@ $("printQrLabelsButton").addEventListener("click", () => {
 
     const qrHtml = code.createImgTag(5, 8);
 
-    return `
-      <div class="label">
-        <div class="header">ID: ${escapeHtml(v.id)}</div>
-        <div class="qr">${qrHtml}</div>
-        <div class="details">
-          <div>Plate: ${escapeHtml(v.plate || "")}</div>
-          <div>Call Sign: ${escapeHtml(v.callsign || "")}</div>
-          <div>ICAO: ${escapeHtml(v.icao || "")}</div>
-        </div>
-      </div>
-    `;
+  return `
+  <div class="label">
+    <div class="qr">${qrHtml}</div>
+    <div class="details">
+      <div>Plate: ${escapeHtml(v.plate || "")}</div>
+      <div>Call Sign: ${escapeHtml(v.callsign || "")}</div>
+      <div>ICAO: ${escapeHtml(v.icao || "")}</div>
+    </div>
+  </div>
+`;
   }).join("");
 
   printWindow.document.write(`
